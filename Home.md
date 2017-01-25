@@ -1,1 +1,1 @@
-![](https://github.com/urielroque/deep-learning/blob/master/accuracy.png)
+![](https://github.com/urielroque/deep-learning/blob/master/seranet.png)
